@@ -1,0 +1,45 @@
+
+TC_VT_001---> verify user is able to click on contacts link
+             - open browser and enter url
+             - enter valid credentials
+             - click on Contacts link
+
+Expected result= Contact page should be displayed
+
+TC_VT_002---> Verify user is able to create Contact with mandatory fileds
+             - open browser and enter url 
+             - Enter valid credentials
+             - Click on Contacts link
+             - Click on Create Contacts Icon(+)
+             - Enter lastname
+             - Click on save button
+
+Expected result= Conatct should be created with last name 
+
+TC_VT_011---> verify user is able to click on Organizations link
+             - open browser and enter url
+             - enter valid credentials
+             - click on Organizations link
+
+Expected result= Verify user is able to create Organization with mandatory fields
+
+TC_VT_012---> Verify user is able to create Organization with mandatory fields
+             - open browser and enter url 
+             - Enter valid credentials
+             - Click on Organization link
+             - Click on Create Organization Icon(+)
+             - Enter Organization name
+             - Click on save button
+
+Expected result= Organizations should be created with organization link  
+
+TC_VT_013---> Verify user is able to create Coantact by adding organization field
+             - open browser and enter url 
+             - Enter valid credentials
+             - Click on Contact link
+             - Click on Create Contact Icon(+)
+             - Enter last name
+             - Click on (+)Icon od adding Organization and select any organization
+             - Click on save button
+
+Expected result= Conatct should be created with organization name.  
